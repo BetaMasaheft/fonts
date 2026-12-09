@@ -3,5 +3,5 @@
     <author>BetaMasaheft</author>
     <website>https://betamasaheft.eu/</website>
     <type>application</type>
-    <target>BetMasData/fonts</target>
+    <target>fonts</target>
 </meta>
