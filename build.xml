@@ -8,7 +8,9 @@
         <echo message="------------------------------------------------------------" />
         <echo message="Creating xar file..." />
         <echo message="------------------------------------------------------------" />
-        <move file="data/" todir="fonts/"/>
+        <move todir="fonts">
+            <fileset dir="data" />
+        </move>
         <zip destfile="./${app.name}.xar">
             <zipfileset dir="fonts/" />
             <zipfileset dir="." includes="expath-pkg.xml" />
