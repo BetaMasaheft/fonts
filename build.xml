@@ -2,20 +2,20 @@
     <xmlproperty file="expath-pkg.xml" />
 
     <property name="app.name" value="bm-fonts" />
-    <property name="app.version" value="${app.version}" />
 
     <target name="xar" description="create xar file">
         <echo message="------------------------------------------------------------" />
         <echo message="Creating xar file..." />
         <echo message="------------------------------------------------------------" />
-        <move todir="fonts/">
+        <copy todir="build/fonts/">
             <fileset dir="data/" />
-        </move>
+        </copy>
+        <copy file="expath-pkg.xml" todir="build"/>
+        <copy file="repo.xml" todir="build"/>
+        <copy file="README.md" todir="build"/>
+
         <zip destfile="./${app.name}.xar">
-            <zipfileset dir="fonts/" />
-            <zipfileset dir="." includes="expath-pkg.xml" />
-            <zipfileset dir="." includes="repo.xml" />
-            <zipfileset dir="." includes="README.md" />
+            <zipfileset dir="build/" />
         </zip>
     </target>
 </project>
