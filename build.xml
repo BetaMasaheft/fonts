@@ -9,14 +9,10 @@
         <echo message="Creating xar file..." />
         <echo message="------------------------------------------------------------" />
         <zip destfile="./${app.name}.xar">
-            <zipfileset dir="data/"/>
+            <zipfileset dir="data/" fullpath="fonts/" />
             <zipfileset dir="." includes="expath-pkg.xml" />
             <zipfileset dir="." includes="repo.xml" />
             <zipfileset dir="." includes="README.md" />
-<!--        
-            
-                 
-             -->
         </zip>
     </target>
 </project>
