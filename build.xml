@@ -8,8 +8,8 @@
         <echo message="------------------------------------------------------------" />
         <echo message="Creating xar file..." />
         <echo message="------------------------------------------------------------" />
-        <move todir="fonts">
-            <fileset dir="data" />
+        <move todir="fonts/">
+            <fileset dir="data/" />
         </move>
         <zip destfile="./${app.name}.xar">
             <zipfileset dir="fonts/" />
