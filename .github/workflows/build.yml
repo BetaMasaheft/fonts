@@ -1,4 +1,4 @@
-name: Deploy release for BM fonts
+name: Deploy release for Betamasaheft fonts
 
 on: [push]
 
