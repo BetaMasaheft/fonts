@@ -1,7 +1,7 @@
-<project default="xar" name="bm-fonts">
+<project default="xar" name="fonts">
     <xmlproperty file="expath-pkg.xml" />
 
-    <property name="app.name" value="bm-fonts" />
+    <property name="app.name" value="fonts" />
 
     <target name="xar" description="create xar file">
         <echo message="------------------------------------------------------------" />
